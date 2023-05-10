@@ -29,6 +29,13 @@ Key: U
 Auto-Run Toggle
 Key: CapsLock
 ```
+### <ins> [AzuAutoStore](https://valheim.thunderstore.io/package/Azumatt/AzuAutoStore/1.0.2)
+```
+Store items in inventory
+Key: LeftShift + G
+```
+
+
 
 # <ins> [EpicLoot](https://valheim.thunderstore.io/package/RandyKnapp/EpicLoot)
 ```

@@ -1,4 +1,17 @@
 # Info on Keybinds
+
+##Small Keybinds
+```
+[Pinnacle](https://valheim.thunderstore.io/package/ComfyMods/Pinnacle)
+Show/hide the PinListPanel On Map
+Key: Tab
+```
+
+
+
+
+
+
 ## EpicLoot
 <ins>Keybinds
 ```
@@ -15,3 +28,14 @@ Key: J
 ```
 
 ## PerfectPlacement
+
+
+
+
+
+
+
+
+
+
+

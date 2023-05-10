@@ -1,4 +1,13 @@
 # Info on Keybinds
+INDEX
+[EpicLoot](https://github.com/NullifiedUser/NullHeim/wiki#-epicloot)
+[PerfectPlacement](https://github.com/NullifiedUser/NullHeim/wiki#-perfectplacement)
+[PlanBuild](https://github.com/NullifiedUser/NullHeim/wiki#-planbuild)
+[ItemDrawers](https://github.com/NullifiedUser/NullHeim/wiki#-itemdrawers)
+
+
+
+
 
 ## Small Keybinds
 ### <ins>[Pinnacle](https://valheim.thunderstore.io/package/ComfyMods/Pinnacle) 

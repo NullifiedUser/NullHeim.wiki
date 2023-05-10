@@ -114,12 +114,14 @@ Key: Keypad8
 ```
 ```
 Increase Scroll Speed
-The key to increase the scroll speed. Increases the amount an object rotates and moves. Holding Shift will increase in increments of 10 instead of 1.
+The key to increase the scroll speed. Increases the amount an object rotates and moves. 
+Holding Shift will increase in increments of 10 instead of 1.
 Key: KeypadPlus
 ```
 ```
 Decrease Scroll Speed
-The key to decrease the scroll speed. Decreases the amount an object rotates and moves. Holding Shift will increase in increments of 10 instead of 1.
+The key to decrease the scroll speed. Decreases the amount an object rotates and moves. 
+Holding Shift will increase in increments of 10 instead of 1.
 Key: KeypadMinus
 ```
 #### <Ins> Grid Alignment

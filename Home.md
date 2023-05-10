@@ -27,17 +27,20 @@ Key: J
 #### <ins> Free Placement Rotation
 ```
 Rotate Y 
-The key to rotate the object you are placing on the Y axis, Rotates placement marker by 1 degree with keep ability to attach to nearly pieces.
+The key to rotate the object you are placing on the Y axis, 
+Rotates placement marker by 1 degree with keep ability to attach to nearly pieces.
 Key: LeftAlt
 ```
 ```
 Rotate X 
-The key to rotate the object you are placing on the X axis, Rotates placement marker by 1 degree with keep ability to attach to nearly pieces.
+The key to rotate the object you are placing on the X axis, 
+Rotates placement marker by 1 degree with keep ability to attach to nearly pieces.
 Key: C
 ```
 ```
 Rotate Z
-The key to rotate the object you are placing on the Z axis, Rotates placement marker by 1 degree with keep ability to attach to nearly pieces.
+The key to rotate the object you are placing on the Z axis, 
+Rotates placement marker by 1 degree with keep ability to attach to nearly pieces.
 Key: V
 ```
 ```
@@ -68,12 +71,14 @@ Key: Keypad8
 ```
 ```
 Increase Scroll Speed
-Increases the amount an object rotates and moves. Holding Shift will increase in increments of 10 instead of 1.
+Increases the amount an object rotates and moves. 
+Holding Shift will increase in increments of 10 instead of 1.
 Key: KeypadPlus
 ```
 ```
 Decrease Scroll Speed
-Decreases the amount an object rotates and moves. Holding Shift will decrease in increments of 10 instead of 1.
+Decreases the amount an object rotates and moves. 
+Holding Shift will decrease in increments of 10 instead of 1.
 Key: KeypadMinus
 ```
 #### <ins> Advanced Editing Mode

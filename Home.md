@@ -14,12 +14,16 @@ Index
 
 
 ## Small Keybinds
-### <ins>[Pinnacle](https://valheim.thunderstore.io/package/ComfyMods/Pinnacle) 
+### <ins> [Pinnacle](https://valheim.thunderstore.io/package/ComfyMods/Pinnacle) 
 ```
 Show/hide the PinListPanel On Map
 Key: Tab
 ```
-
+### <ins> [WardIsLove](https://valheim.thunderstore.io/package/Azumatt/WardIsLove)
+```
+WardHotKey
+Key: G
+```
 
 
 # <ins> [EpicLoot](https://valheim.thunderstore.io/package/RandyKnapp/EpicLoot)

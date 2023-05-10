@@ -22,7 +22,7 @@ Key: Tab
 ### <ins> [WardIsLove](https://valheim.thunderstore.io/package/Azumatt/WardIsLove)
 ```
 WardHotKey
-Key: G
+Key: U
 ```
 
 

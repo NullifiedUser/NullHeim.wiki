@@ -24,7 +24,11 @@ Key: Tab
 WardHotKey
 Key: U
 ```
-
+### <ins> [ToggleMovementMod](https://valheim.thunderstore.io/package/GetOffMyLawn/ToggleMovementMod)
+```
+Auto-Run Toggle
+Key: CapsLock
+```
 
 # <ins> [EpicLoot](https://valheim.thunderstore.io/package/RandyKnapp/EpicLoot)
 ```

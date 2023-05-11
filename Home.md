@@ -34,7 +34,15 @@ Key: CapsLock
 Store items in inventory
 Key: LeftShift + G
 ```
-
+### <ins> [BetterArchery](https://valheim.thunderstore.io/package/ishid4/BetterArchery)
+```
+Bow Zoom
+Key: RightMouse
+```
+```
+Cancel Shooting Bow
+Key: E
+```
 
 
 # <ins> [EpicLoot](https://valheim.thunderstore.io/package/RandyKnapp/EpicLoot)

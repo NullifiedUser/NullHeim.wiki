@@ -24,11 +24,6 @@ Key: Tab
 WardHotKey
 Key: U
 ```
-### <ins> [ToggleMovementMod](https://valheim.thunderstore.io/package/GetOffMyLawn/ToggleMovementMod)
-```
-Auto-Run Toggle
-Key: CapsLock
-```
 ### <ins> [AzuAutoStore](https://valheim.thunderstore.io/package/Azumatt/AzuAutoStore/1.0.2)
 ```
 Store items in inventory

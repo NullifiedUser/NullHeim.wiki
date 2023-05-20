@@ -214,6 +214,10 @@ Enable Snapping
 Key: F10
 ```
 ```
+To Increase grid size hold down (Key) then use the keybinds below
+Key: RightCtrl
+```
+```
 Decrease X
 Key: LeftArrow
 Increase X

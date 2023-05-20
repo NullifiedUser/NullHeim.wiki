@@ -202,13 +202,28 @@ Left Alt + Interact (At 0 quantity) - Clear the item type from the drawer
 Left Shift + Interact - Deposits all of the item in your inventory into the drawer
 ```
 
+# <ins> [Plant Easily](https://valheim.thunderstore.io/package/Advize/PlantEasily) 
 
-
-
-
-
-
-
+```
+Enable Mod
+Key: F8
+```
+```
+Enable Snapping
+Key: F10
+```
+```
+Decrease X
+Key: LeftArrow
+Increase X
+Key: RightArrow
+```
+```
+Decrease Y
+Key: UpArrow
+Increase Y
+Key: DownArrow
+```
 
 
 

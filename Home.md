@@ -9,6 +9,7 @@ Index
 
 [ItemDrawers](https://github.com/NullifiedUser/NullHeim/wiki#-itemdrawers)
 
+[PlantEasily](https://github.com/NullifiedUser/NullHeim/wiki#-plant-easily)
 
 
 

@@ -7,7 +7,7 @@ Index
 
 [PlanBuild](https://github.com/NullifiedUser/NullHeim/wiki#-planbuild)
 
-[ItemDrawers](https://github.com/NullifiedUser/NullHeim/wiki#-itemdrawers)
+[AzuAutoStore](https://github.com/NullifiedUser/NullHeim/wiki#-azuautostore)
 
 [PlantEasily](https://github.com/NullifiedUser/NullHeim/wiki#-plant-easily)
 

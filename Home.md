@@ -15,17 +15,17 @@ Index
 
 
 ## Small Keybinds
-### <ins> [Pinnacle](https://valheim.thunderstore.io/package/ComfyMods/Pinnacle) 
+### <ins> [Pinnacle](https://thunderstore.io/c/valheim/p/ComfyMods/Pinnacle) 
 ```
 Show/hide the PinListPanel On Map
 Key: Tab
 ```
-### <ins> [WardIsLove](https://valheim.thunderstore.io/package/Azumatt/WardIsLove)
+### <ins> [WardIsLove](https://thunderstore.io/c/valheim/p/Azumatt/WardIsLove)
 ```
 WardHotKey
 Key: U
 ```
-### <ins> [BetterArchery](https://valheim.thunderstore.io/package/ishid4/BetterArchery)
+### <ins> [BetterArchery](https://thunderstore.io/c/valheim/p/ishid4/BetterArchery)
 ```
 Bow Zoom
 Key: RightMouse
@@ -36,7 +36,7 @@ Key: E
 ```
 
 
-# <ins> [EpicLoot](https://valheim.thunderstore.io/package/RandyKnapp/EpicLoot)
+# <ins> [EpicLoot](https://thunderstore.io/c/valheim/p/RandyKnapp/EpicLoot)
 ```
 Ability Hotkey 1
 Key: G
@@ -50,7 +50,7 @@ Ability Hotkey 3
 Key: J
 ```
 
-# <ins> [PerfectPlacement](https://valheim.thunderstore.io/package/Azumatt/PerfectPlacement)
+# <ins> [PerfectPlacement](https://thunderstore.io/c/valheim/p/Azumatt/PerfectPlacement)
 #### <ins> Free Placement Rotation
 ```
 Rotate Y 
@@ -167,29 +167,6 @@ Change Default Alignment
 The key to change the default alignment
 Key: F6
 ```
-
-# <ins> [PlanBuild](https://valheim.thunderstore.io/package/MathiasDecrock/PlanBuild)
-```
-Blueprint Marketplace GUI toggle
-Key: End
-```
-```
-ShiftModifier
-Key: Leftshift
-```
-```
-CtrlModifier
-Key: LeftControl
-```
-```
-AltModifier
-Key: LeftAlt
-```
-```
-Toggle
-Key: Q
-```
-
 # <ins> [AzuAutoStore](https://thunderstore.io/c/valheim/p/Azumatt/AzuAutoStore)
 ```
 While holding this, you can search nearby chests for the prefab you clicked in your inventory
@@ -199,7 +176,7 @@ Hold
 Key: Z
 ```
 
-# <ins> [Plant Easily](https://valheim.thunderstore.io/package/Advize/PlantEasily) 
+# <ins> [Plant Easily](https://thunderstore.io/c/valheim/p/Advize/PlantEasily) 
 
 ```
 Enable Mod

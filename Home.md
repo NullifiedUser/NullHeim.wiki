@@ -195,12 +195,13 @@ Toggle
 Key: Q
 ```
 
-# <ins> [ItemDrawers](https://valheim.thunderstore.io/package/makail/ItemDrawers)
+# <ins> [AzuAutoStore](https://thunderstore.io/c/valheim/p/Azumatt/AzuAutoStore)
 ```
-Interact - Takes a stack from the drawer
-Left Alt + Interact - Takes a single item from the drawer
-Left Alt + Interact (At 0 quantity) - Clear the item type from the drawer
-Left Shift + Interact - Deposits all of the item in your inventory into the drawer
+While holding this, you can search nearby chests for the prefab you clicked in your inventory
+Key: Y
+While holding this, left clicking on items or right clicking on slots to favourite them.
+Hold
+Key: Z
 ```
 
 # <ins> [Plant Easily](https://valheim.thunderstore.io/package/Advize/PlantEasily) 

@@ -5,8 +5,6 @@ Index
 
 [PerfectPlacement](https://github.com/NullifiedUser/NullHeim/wiki#-perfectplacement)
 
-[PlanBuild](https://github.com/NullifiedUser/NullHeim/wiki#-planbuild)
-
 [AzuAutoStore](https://github.com/NullifiedUser/NullHeim/wiki#-azuautostore)
 
 [PlantEasily](https://github.com/NullifiedUser/NullHeim/wiki#-plant-easily)

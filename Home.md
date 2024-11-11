@@ -25,11 +25,6 @@ Key: Tab
 WardHotKey
 Key: U
 ```
-### <ins> [AzuAutoStore](https://valheim.thunderstore.io/package/Azumatt/AzuAutoStore/1.0.2)
-```
-Store items in inventory
-Key: LeftShift + G
-```
 ### <ins> [BetterArchery](https://valheim.thunderstore.io/package/ishid4/BetterArchery)
 ```
 Bow Zoom
